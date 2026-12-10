@@ -1,0 +1,8 @@
+test_catalog (test_preserve.Tests.test_catalog) ... ok
+test_classify (test_preserve.Tests.test_classify) ... ok
+test_snapshot (test_preserve.Tests.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.010s
+
+OK
